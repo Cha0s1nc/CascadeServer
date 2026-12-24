@@ -1,5 +1,9 @@
 # Cascade Server
 
+## THIS PLUGIN HAS BEEN MOVED TO THE CASCADE PROJECT REPO
+
+This repo serves as an archive for 1.0 now, if you want to get CascadeServer, go through the steps in Cascade Project's monorepo.
+
 A Jellyfin plugin that works with the [Cascade](https://github.com/Cha0s1nc/Cascade-Project) music player. It fetches lyrics and keeps them on your server, so every Cascade user on it shares them:
 
 - word-level karaoke lyrics from Kugou,
